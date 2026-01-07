@@ -1,0 +1,8 @@
+{
+  "name": "Nuscoffee - Elegant Classic Cafe",
+  "description": "A luxury cafe website featuring classic Indonesian coffee heritage with a modern elegant aesthetic.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
